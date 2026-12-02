@@ -3,7 +3,7 @@ import { Question, QuestionBlueprint, CognitiveLevel, Difficulty } from '../type
 /**
  * Data Acuan Matriks Kisi-Kisi Penulisan Soal Tes Sumatif
  * Kurikulum Merdeka - Fase C (Kelas VI) Mata Pelajaran Matematika
- * Lingkup Materi: Rasio
+ * Lingkup Materi: Rasio, Pecahan, Bilangan Desimal, & Persen
  */
 
 export interface BlueprintDefinition {
@@ -14,14 +14,14 @@ export interface BlueprintDefinition {
   bobotSkor: number;
 }
 
-// Peta acuan default 15 butir soal Kurikulum Merdeka (Lingkup Materi: Rasio)
+// Peta acuan default 20 butir soal Kurikulum Merdeka
 export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
   1: {
     elemen: 'Bilangan',
     tujuanPembelajaran:
       'Peserta didik dapat menyatakan dan menyederhanakan rasio dua besaran dalam bentuk paling sederhana.',
     indikatorSoal:
-      'Disajikan jumlah dua jenis buah dalam keranjang, peserta didik dapat menentukan bentuk paling sederhana dari rasio banyak kedua buah tersebut.',
+      'Disajikan gambar dan jumlah dua jenis buah dalam keranjang, peserta didik dapat menentukan bentuk paling sederhana dari rasio banyak kedua buah tersebut.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
@@ -39,7 +39,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menentukan nilai besaran menggunakan konsep rasio ekuivalen dalam konteks campuran.',
     indikatorSoal:
-      'Disajikan rasio campuran sirup dan air matang serta takaran sirup yang digunakan, peserta didik dapat menghitung volume air matang yang dibutuhkan.',
+      'Disajikan gambar dan rasio campuran sirup dan air matang serta takaran sirup yang digunakan, peserta didik dapat menghitung volume air matang yang dibutuhkan.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
@@ -71,12 +71,12 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     bobotSkor: 1,
   },
   7: {
-    elemen: 'Pengukuran',
+    elemen: 'Bilangan',
     tujuanPembelajaran:
-      'Peserta didik dapat menggunakan rasio skala pada denah atau peta untuk menentukan ukuran sebenarnya.',
+      'Peserta didik dapat melakukan operasi penjumlahan bilangan pecahan berpenyebut sama dalam konteks sehari-hari.',
     indikatorSoal:
-      'Disajikan skala denah taman sekolah dan panjang objek pada denah dalam cm, peserta didik dapat menghitung panjang objek sebenarnya dalam satuan meter.',
-    levelKognitif: 'L2',
+      'Disajikan gambar kue yang dipotong menjadi 8 bagian sama besar dan cerita dua anak yang memakan kue, peserta didik dapat menghitung jumlah bagian kue yang dimakan seluruhnya.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   8: {
@@ -98,24 +98,78 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     bobotSkor: 1,
   },
   10: {
-    elemen: 'Pengukuran',
+    elemen: 'Bilangan',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis permasalahan rasio berbalik nilai yang melibatkan kecepatan dan waktu tempuh.',
+      'Peserta didik dapat menyelesaikan masalah sederhana yang melibatkan perkalian bilangan pecahan.',
     indikatorSoal:
-      'Disajikan kecepatan dan waktu tempuh perjalanan pertama serta kecepatan baru pada jarak yang sama, peserta didik dapat menentukan waktu tempuh yang dibutuhkan.',
-    levelKognitif: 'L3',
+      'Disajikan persediaan gula pasir dalam bentuk pecahan dan bagian pecahan yang digunakan untuk membuat kue, peserta didik dapat menghitung berat gula yang digunakan.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   11: {
     elemen: 'Bilangan',
     tujuanPembelajaran:
-      'Peserta didik dapat mengidentifikasi berbagai pasangan bilangan yang membentuk rasio ekuivalen.',
+      'Peserta didik dapat menyelesaikan masalah sederhana yang melibatkan pembagian bilangan pecahan.',
     indikatorSoal:
-      'Disajikan rasio campuran cat warna biru dan putih serta 3 pilihan kombinasi takaran, peserta didik dapat memilih semua kombinasi yang memiliki rasio ekuivalen.',
-    levelKognitif: 'L2',
+      'Disajikan volume madu dalam pecahan liter yang dituangkan ke dalam botol kecil berukuran pecahan liter, peserta didik dapat menentukan banyak botol yang dibutuhkan.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   12: {
+    elemen: 'Bilangan',
+    tujuanPembelajaran:
+      'Peserta didik dapat melakukan operasi penjumlahan bilangan desimal sederhana secara tepat.',
+    indikatorSoal:
+      'Disajikan dua bilangan desimal dengan satu dan dua angka di belakang koma, peserta didik dapat menentukan hasil penjumlahannya.',
+    levelKognitif: 'L1',
+    bobotSkor: 1,
+  },
+  13: {
+    elemen: 'Bilangan',
+    tujuanPembelajaran:
+      'Peserta didik dapat mengubah bentuk pecahan biasa menjadi bilangan persen.',
+    indikatorSoal:
+      'Disajikan sebuah pecahan biasa sederhana, peserta didik dapat menentukan bentuk persen yang senilai.',
+    levelKognitif: 'L1',
+    bobotSkor: 1,
+  },
+  14: {
+    elemen: 'Bilangan',
+    tujuanPembelajaran:
+      'Peserta didik dapat melakukan operasi penjumlahan pecahan biasa berpenyebut sama dengan tepat.',
+    indikatorSoal:
+      'Disajikan berat dua jenis bahan dalam pecahan berpenyebut sama, peserta didik dapat menentukan jumlah berat seluruhnya.',
+    levelKognitif: 'L1',
+    bobotSkor: 1,
+  },
+  15: {
+    elemen: 'Bilangan',
+    tujuanPembelajaran:
+      'Peserta didik dapat melakukan operasi hitung sederhana perkalian dan pembagian pecahan biasa.',
+    indikatorSoal:
+      'Disajikan operasi hitung perkalian dan pembagian tiga pecahan biasa sederhana, peserta didik dapat menentukan hasilnya dengan tepat.',
+    levelKognitif: 'L1',
+    bobotSkor: 1,
+  },
+  16: {
+    elemen: 'Bilangan',
+    tujuanPembelajaran:
+      'Peserta didik dapat mengubah bentuk bilangan persen menjadi bilangan desimal.',
+    indikatorSoal:
+      'Disajikan sebuah bilangan persen sederhana, peserta didik dapat menentukan bentuk bilangan desimal yang senilai.',
+    levelKognitif: 'L1',
+    bobotSkor: 1,
+  },
+  17: {
+    elemen: 'Bilangan',
+    tujuanPembelajaran:
+      'Peserta didik dapat mengidentifikasi berbagai pasangan bilangan yang membentuk rasio ekuivalen.',
+    indikatorSoal:
+      'Disajikan gambar dan rasio campuran cat warna biru dan putih serta 3 pilihan kombinasi takaran, peserta didik dapat memilih semua kombinasi yang memiliki rasio ekuivalen.',
+    levelKognitif: 'L2',
+    bobotSkor: 1,
+  },
+  18: {
     elemen: 'Bilangan',
     tujuanPembelajaran:
       'Peserta didik dapat mengevaluasi rasio bagian terhadap bagian, bagian terhadap keseluruhan, serta selisih dari suatu kumpulan data.',
@@ -124,7 +178,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
-  13: {
+  19: {
     elemen: 'Aljabar',
     tujuanPembelajaran:
       'Peserta didik dapat menerapkan konsep laju satuan dan proporsi senilai dalam transaksi jual beli.',
@@ -133,21 +187,12 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
-  14: {
-    elemen: 'Pengukuran',
-    tujuanPembelajaran:
-      'Peserta didik dapat menganalisis skala denah untuk menentukan ukuran sebenarnya, rasio sisi, dan luas bangun datar.',
-    indikatorSoal:
-      'Disajikan denah ruang kelas berskala 1 : 150 dengan ukuran panjang dan lebar pada gambar, peserta didik dapat memilih semua pernyataan benar terkait ukuran sebenarnya, rasio sisi, dan luasnya.',
-    levelKognitif: 'L3',
-    bobotSkor: 1,
-  },
-  15: {
+  20: {
     elemen: 'Bilangan',
     tujuanPembelajaran:
       'Peserta didik dapat membandingkan rasio konsentrasi beberapa campuran untuk menarik kesimpulan yang tepat.',
     indikatorSoal:
-      'Disajikan data takaran gula dan air pada tiga gelas percobaan, peserta didik dapat membandingkan tingkat kemanisan larutan dan memilih semua pernyataan yang benar.',
+      'Disajikan gambar dan data takaran gula serta air pada tiga gelas percobaan, peserta didik dapat membandingkan tingkat kemanisan larutan dan memilih semua pernyataan yang benar.',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
@@ -256,13 +301,10 @@ export function getQuestionBlueprint(q: Question, index: number): QuestionBluepr
 
 function inferElemenFromTopic(topic: string): string {
   const t = topic.toLowerCase();
-  if (t.includes('skala') || t.includes('denah') || t.includes('kecepatan') || t.includes('ukuran')) {
-    return 'Pengukuran';
-  }
   if (t.includes('selisih') || t.includes('jumlah') || t.includes('tiga besaran') || t.includes('proporsi') || t.includes('campuran')) {
     return 'Aljabar';
   }
-  if (t.includes('rasio') || t.includes('laju') || t.includes('bilangan')) {
+  if (t.includes('rasio') || t.includes('laju') || t.includes('pecahan') || t.includes('desimal') || t.includes('persen') || t.includes('bilangan')) {
     return 'Bilangan';
   }
   return 'Bilangan';

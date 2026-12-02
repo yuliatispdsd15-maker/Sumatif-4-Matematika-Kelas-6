@@ -1,13 +1,13 @@
 import { Question } from '../types';
 import imgApelJeruk from '../assets/images/rasio_apel_jeruk_1795665443610.jpg';
 import imgSirupAir from '../assets/images/rasio_sirup_air_1795665443687.jpg';
-import imgDenahKolam from '../assets/images/denah_kolam_taman_1795665445430.jpg';
+import imgKuePecahan from '../assets/images/penjumlahan_pecahan_kue_1796237268347.jpg';
 import imgCatWarna from '../assets/images/rasio_cat_warna_1795665445387.jpg';
 import imgLarutanGula from '../assets/images/rasio_larutan_gula_1795665445586.jpg';
 
 export const INITIAL_QUESTIONS: Question[] = [
-  // --- PILIHAN GANDA (10 SOAL) ---
-  // Lingkup Materi: Rasio (Matematika Kelas VI - KKTP 66)
+  // --- PILIHAN GANDA (16 SOAL) ---
+  // Lingkup Materi: Rasio, Pecahan, Bilangan Desimal, & Bilangan Persen (Matematika Kelas VI - KKTP 66)
   {
     id: 1,
     type: 'pg',
@@ -111,20 +111,20 @@ export const INITIAL_QUESTIONS: Question[] = [
   {
     id: 7,
     type: 'pg',
-    topic: 'Rasio Skala pada Denah',
-    difficulty: 'Sedang',
-    imageUrl: imgDenahKolam,
-    imageCaption: 'Denah taman sekolah (Skala 1 : 200 • Panjang kolam pada denah = 4,5 cm)',
-    text: 'Perhatikan gambar denah taman sekolah di atas! Pada denah yang menggunakan skala 1 : 200 tersebut, panjang kolam ikan digambar sepanjang 4,5 cm. Berapakah panjang kolam ikan sebenarnya dalam satuan meter?',
+    topic: 'Penjumlahan Pecahan',
+    difficulty: 'Mudah',
+    imageUrl: imgKuePecahan,
+    imageCaption: 'Ilustrasi satu loyang kue yang dipotong menjadi 8 bagian sama besar',
+    text: 'Perhatikan gambar kue yang dipotong menjadi 8 bagian sama besar di atas! Kakak memakan 2/8 bagian kue dan Adik memakan 3/8 bagian kue tersebut. Berapa bagian kue yang telah dimakan oleh Kakak dan Adik seluruhnya?',
     options: [
-      { id: 'A', text: '0,9 meter' },
-      { id: 'B', text: '9 meter' },
-      { id: 'C', text: '45 meter' },
-      { id: 'D', text: '90 meter' },
+      { id: 'A', text: '4/8 bagian' },
+      { id: 'B', text: '5/8 bagian' },
+      { id: 'C', text: '5/16 bagian' },
+      { id: 'D', text: '6/8 bagian' },
     ],
     correctAnswer: 'B',
     explanation:
-      'Skala 1 : 200 berarti 1 cm pada denah mewakili 200 cm sebenarnya.\nPanjang sebenarnya = 4,5 cm × 200 = 900 cm.\nUbah ke meter (dibagi 100): 900 ÷ 100 = 9 meter.',
+      'Bagian kue yang dimakan Kakak = 2/8.\nBagian kue yang dimakan Adik = 3/8.\nKarena penyebut sudah sama (8), jumlahkan pembilangnya:\n2/8 + 3/8 = (2 + 3)/8 = 5/8 bagian.',
   },
   {
     id: 8,
@@ -161,24 +161,121 @@ export const INITIAL_QUESTIONS: Question[] = [
   {
     id: 10,
     type: 'pg',
-    topic: 'Rasio Berbalik Nilai (Kecepatan & Waktu)',
-    difficulty: 'Sukar',
-    text: 'Untuk menempuh jarak dari rumah ke sekolah dengan kecepatan rata-rata 30 km/jam, Ayah membutuhkan waktu 20 menit. Jika suatu hari Ayah berkendara dengan kecepatan rata-rata 40 km/jam, berapa menit waktu yang dibutuhkan Ayah untuk menempuh jarak yang sama?',
+    topic: 'Perkalian Pecahan',
+    difficulty: 'Mudah',
+    text: 'Ibu memiliki 1/2 kg gula pasir. Sebanyak 3/4 bagian dari gula pasir tersebut digunakan untuk membuat kue. Berapa kg gula pasir yang digunakan Ibu?',
     options: [
-      { id: 'A', text: '12 menit' },
-      { id: 'B', text: '15 menit' },
-      { id: 'C', text: '18 menit' },
-      { id: 'D', text: '25 menit' },
+      { id: 'A', text: '3/8 kg' },
+      { id: 'B', text: '4/6 kg' },
+      { id: 'C', text: '1/4 kg' },
+      { id: 'D', text: '3/6 kg' },
+    ],
+    correctAnswer: 'A',
+    explanation:
+      'Gula pasir yang digunakan = 3/4 × 1/2 kg.\nKalikan pembilang dengan pembilang dan penyebut dengan penyebut:\n(3 × 1) / (4 × 2) = 3/8 kg.',
+  },
+  {
+    id: 11,
+    type: 'pg',
+    topic: 'Pembagian Pecahan',
+    difficulty: 'Mudah',
+    text: 'Ibu memiliki 3/4 liter madu yang akan dituangkan sama banyak ke dalam beberapa botol kecil berukuran 1/4 liter. Berapa banyak botol kecil yang dibutuhkan Ibu?',
+    options: [
+      { id: 'A', text: '2 botol' },
+      { id: 'B', text: '3 botol' },
+      { id: 'C', text: '4 botol' },
+      { id: 'D', text: '6 botol' },
     ],
     correctAnswer: 'B',
     explanation:
-      'Semakin besar kecepatan, semakin singkat waktu tempuh (perbandingan berbalik nilai).\nKecepatan₁ × Waktu₁ = Kecepatan₂ × Waktu₂\n30 × 20 = 40 × Waktu₂\n600 = 40 × Waktu₂\nWaktu₂ = 600 ÷ 40 = 15 menit.',
+      'Banyak botol = 3/4 ÷ 1/4.\nUbah pembagian menjadi perkalian dengan kebalikannya:\n3/4 × 4/1 = 12/4 = 3 botol.',
+  },
+  {
+    id: 12,
+    type: 'pg',
+    topic: 'Bilangan Desimal',
+    difficulty: 'Mudah',
+    text: 'Hasil penjumlahan bilangan desimal 2,45 + 1,3 adalah...',
+    options: [
+      { id: 'A', text: '2,58' },
+      { id: 'B', text: '3,48' },
+      { id: 'C', text: '3,75' },
+      { id: 'D', text: '3,85' },
+    ],
+    correctAnswer: 'C',
+    explanation:
+      'Sejajarkan tanda koma desimal saat menjumlahkan:\n2,45 + 1,30 = 3,75.',
+  },
+  {
+    id: 13,
+    type: 'pg',
+    topic: 'Bilangan Persen',
+    difficulty: 'Mudah',
+    text: 'Bentuk persen dari pecahan 3/4 adalah...',
+    options: [
+      { id: 'A', text: '25%' },
+      { id: 'B', text: '50%' },
+      { id: 'C', text: '60%' },
+      { id: 'D', text: '75%' },
+    ],
+    correctAnswer: 'D',
+    explanation:
+      'Untuk mengubah pecahan menjadi persen, kalikan dengan 100%:\n3/4 × 100% = 300% ÷ 4 = 75%.',
   },
 
-  // --- PILIHAN GANDA KOMPLEKS (5 SOAL) ---
+  {
+    id: 14,
+    type: 'pg',
+    topic: 'Penjumlahan Pecahan',
+    difficulty: 'Mudah',
+    text: 'Dayu membeli 1/5 kg kacang hijau dan 2/5 kg kacang tanah di warung. Berapa kilogram jumlah seluruh kacang yang dibeli Dayu?',
+    options: [
+      { id: 'A', text: '2/5 kg' },
+      { id: 'B', text: '3/5 kg' },
+      { id: 'C', text: '3/10 kg' },
+      { id: 'D', text: '4/5 kg' },
+    ],
+    correctAnswer: 'B',
+    explanation:
+      'Karena penyebut sudah sama (5), langsung jumlahkan pembilangnya:\n1/5 + 2/5 = (1 + 2)/5 = 3/5 kg.',
+  },
+  {
+    id: 15,
+    type: 'pg',
+    topic: 'Perkalian dan Pembagian Pecahan',
+    difficulty: 'Mudah',
+    text: 'Hasil dari operasi hitung pecahan 1/2 × 2/3 ÷ 1/3 adalah...',
+    options: [
+      { id: 'A', text: '1/3' },
+      { id: 'B', text: '2/3' },
+      { id: 'C', text: '1' },
+      { id: 'D', text: '2' },
+    ],
+    correctAnswer: 'C',
+    explanation:
+      'Hitung perkalian terlebih dahulu:\n1/2 × 2/3 = 2/6 = 1/3.\nLalu bagi dengan 1/3:\n1/3 ÷ 1/3 = 1/3 × 3/1 = 1.',
+  },
+  {
+    id: 16,
+    type: 'pg',
+    topic: 'Bilangan Desimal & Bilangan Persen',
+    difficulty: 'Mudah',
+    text: 'Bentuk bilangan desimal dari 50% adalah...',
+    options: [
+      { id: 'A', text: '0,05' },
+      { id: 'B', text: '0,25' },
+      { id: 'C', text: '0,5' },
+      { id: 'D', text: '5,0' },
+    ],
+    correctAnswer: 'C',
+    explanation:
+      '50% berarti 50 per 100 (50/100).\n50/100 = 0,50 = 0,5.',
+  },
+
+  // --- PILIHAN GANDA KOMPLEKS (4 SOAL) ---
   // Ketentuan: Kemungkinan lebih dari 1 pilihan jawaban benar, setiap soal memiliki 3 pilihan jawaban
   {
-    id: 11,
+    id: 17,
     type: 'pgk',
     topic: 'Rasio Ekuivalen (Campuran Cat)',
     difficulty: 'Mudah',
@@ -195,7 +292,7 @@ export const INITIAL_QUESTIONS: Question[] = [
       'Rasio acuan = 3 : 4.\n- Opsi A: 6 : 8 disederhanakan (dibagi 2) = 3 : 4 (Benar - A).\n- Opsi B: 9 : 12 disederhanakan (dibagi 3) = 3 : 4 (Benar - B).\n- Opsi C: 12 : 15 disederhanakan (dibagi 3) = 4 : 5, bukan 3 : 4 (Salah - C).\nJadi, pilihan yang benar adalah A dan B.',
   },
   {
-    id: 12,
+    id: 18,
     type: 'pgk',
     topic: 'Rasio Bagian, Keseluruhan, & Selisih',
     difficulty: 'Sedang',
@@ -210,7 +307,7 @@ export const INITIAL_QUESTIONS: Question[] = [
       'Total seluruh pot = 20 + 35 = 55 pot.\n- Opsi A: Rasio mawar : melati = 20 : 35 = 4 : 7 (Benar - A).\n- Opsi B: Rasio melati : seluruh pot = 35 : 55 = 7 : 11 (Benar - B).\n- Opsi C: Selisih = 35 - 20 = 15 pot. Rasio selisih : mawar = 15 : 20 = 3 : 4, bukan 3 : 5 (Salah - C).\nJadi, pilihan yang benar adalah A dan B.',
   },
   {
-    id: 13,
+    id: 19,
     type: 'pgk',
     topic: 'Laju Satuan & Proporsi Harga',
     difficulty: 'Sedang',
@@ -225,22 +322,7 @@ export const INITIAL_QUESTIONS: Question[] = [
       'Perhitungan rasio harga dan berat mangga:\n- Opsi A: Harga 1 kg = Rp45.000,00 ÷ 3 = Rp15.000,00 (Benar - A).\n- Opsi B: Harga 5 kg = 5 × Rp15.000,00 = Rp75.000,00 (Benar - B).\n- Opsi C: Berat untuk Rp105.000,00 = 105.000 ÷ 15.000 = 7 kg (Benar - C).\nKetiga pernyataan (A, B, dan C) bernilai benar.',
   },
   {
-    id: 14,
-    type: 'pgk',
-    topic: 'Skala Denah & Rasio Ukuran',
-    difficulty: 'Sukar',
-    text: 'Sebuah ruang kelas digambar pada denah dengan skala 1 : 150. Pada denah, ruang kelas tersebut berbentuk persegi panjang dengan panjang 6 cm dan lebar 4 cm. Pilihlah SEMUA pernyataan yang BENAR! (Pilihan benar bisa lebih dari satu)',
-    options: [
-      { id: 'A', text: 'Panjang ruang kelas sebenarnya adalah 9 meter' },
-      { id: 'B', text: 'Rasio panjang terhadap lebar ruang kelas sebenarnya adalah 2 : 3' },
-      { id: 'C', text: 'Luas ruang kelas sebenarnya adalah 54 meter persegi (m²)' },
-    ],
-    correctAnswer: ['A', 'C'],
-    explanation:
-      'Perhitungan ukuran sebenarnya (skala 1 : 150):\n- Panjang sebenarnya = 6 cm × 150 = 900 cm = 9 meter (Benar - A).\n- Lebar sebenarnya = 4 cm × 150 = 600 cm = 6 meter.\n- Rasio panjang : lebar sebenarnya = 9 : 6 = 3 : 2, bukan 2 : 3 (Salah - B).\n- Luas sebenarnya = 9 m × 6 m = 54 m² (Benar - C).\nJadi, pilihan yang benar adalah A dan C.',
-  },
-  {
-    id: 15,
+    id: 20,
     type: 'pgk',
     topic: 'Perbandingan Rasio Konsentrasi Larutan',
     difficulty: 'Sukar',

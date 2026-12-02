@@ -1,6 +1,7 @@
 import { jsPDF } from 'jspdf';
 import { CONFIG } from '../config';
 import { ExamResult, Question } from '../types';
+import { INITIAL_QUESTIONS } from '../data/defaultQuestions';
 import { getQuestionBlueprint, getBlueprintStatistics, formatCorrectAnswer } from '../data/blueprintData';
 import { computeItemAnalysis } from './itemAnalysisHelper';
 
@@ -137,7 +138,7 @@ export function downloadStudentResultPDF(result: ExamResult): void {
   y += 8;
 
   // Baris-baris tabel
-  const totalQuestionsCount = (result.benar || 0) + (result.salah || 0) > 0 ? (result.benar || 0) + (result.salah || 0) : 15;
+  const totalQuestionsCount = (result.benar || 0) + (result.salah || 0) > 0 ? (result.benar || 0) + (result.salah || 0) : INITIAL_QUESTIONS.length;
   const integrityStatus = result.submissionReason === 'violation_limit'
     ? 'Dihentikan Otomatis (3x Pelanggaran Pindah Tab)'
     : result.violationsCount && result.violationsCount > 0

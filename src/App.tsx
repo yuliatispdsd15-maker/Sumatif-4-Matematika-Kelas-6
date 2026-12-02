@@ -15,7 +15,7 @@ import { Stage3Result } from './components/Stage3Result';
 import { Stage4TeacherPanel } from './components/Stage4TeacherPanel';
 import { TeacherAuthModal } from './components/TeacherAuthModal';
 
-const STORAGE_QUESTIONS_KEY = 'sd2_cupel_rasio_questions_v4';
+const STORAGE_QUESTIONS_KEY = 'sd2_cupel_rasio_questions_v7';
 const STORAGE_ALLOW_REVIEW_KEY = 'sd3_loloan_timur_allow_review';
 const STORAGE_STRICT_SECURITY_KEY = 'sd3_strict_exam_mode';
 
@@ -36,7 +36,7 @@ export default function App() {
       const saved = localStorage.getItem(STORAGE_QUESTIONS_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        // Pastikan jumlah dan struktur sesuai dengan distribusi soal terbaru (15 soal: 10 PG, 5 PGK)
+        // Pastikan jumlah dan struktur sesuai dengan distribusi soal terbaru (20 soal: 16 PG, 4 PGK)
         if (Array.isArray(parsed) && parsed.length === INITIAL_QUESTIONS.length) {
           return parsed;
         }
@@ -87,7 +87,7 @@ export default function App() {
     });
   };
 
-  // Reset soal ke 15 butir standar (10 PG, 5 PGK)
+  // Reset soal ke 20 butir standar (16 PG, 4 PGK)
   const handleResetDefaultQuestions = () => {
     setQuestions(INITIAL_QUESTIONS);
     try {
